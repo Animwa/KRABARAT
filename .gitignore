@@ -1,0 +1,23 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+.aistudio/
+server.js
+.vercel/
+.vscode/
+.idea/
+*.local
+Thumbs.db
+
+# Tidak diperlukan untuk deploy Vercel (tetap aman tersimpan lokal)
+google-apps-script/
+*.gs
+server.ts
+lib/
+metadata.json
+public/assets/aistudio/

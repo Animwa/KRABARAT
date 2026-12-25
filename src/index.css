@@ -1,0 +1,282 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+html,
+body,
+#root {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+@media screen {
+  /* Soft, glare-free light theme */
+  html:not(.dark) {
+    color-scheme: light;
+  }
+
+  html:not(.dark) body {
+    background-color: #dce3df;
+    color: #2b3c36;
+  }
+
+  /* Main surfaces */
+  html:not(.dark) .bg-slate-100 {
+    background-color: #dce3df !important;
+  }
+  html:not(.dark) .bg-white {
+    background-color: #eef2ef !important;
+  }
+  html:not(.dark) .bg-slate-50 {
+    background-color: #e4eae6 !important;
+  }
+  html:not(.dark) .bg-slate-200 {
+    background-color: #d3dcd7 !important;
+  }
+
+  /* Subtle tinted surfaces */
+  html:not(.dark) .bg-emerald-50,
+  html:not(.dark) .bg-emerald-50\/70 {
+    background-color: #d8ebe2 !important;
+  }
+  html:not(.dark) .bg-emerald-100 {
+    background-color: #c6e2d4 !important;
+  }
+  html:not(.dark) .bg-blue-50 {
+    background-color: #d9e5f5 !important;
+  }
+  html:not(.dark) .bg-blue-100 {
+    background-color: #c7d9f0 !important;
+  }
+  html:not(.dark) .bg-pink-50 {
+    background-color: #f0dce5 !important;
+  }
+  html:not(.dark) .bg-pink-100 {
+    background-color: #e8cad8 !important;
+  }
+  html:not(.dark) .bg-amber-50 {
+    background-color: #f1e8d2 !important;
+  }
+  html:not(.dark) .bg-amber-100 {
+    background-color: #e8d9b5 !important;
+  }
+  html:not(.dark) .bg-rose-50 {
+    background-color: #f0dcdf !important;
+  }
+  html:not(.dark) .bg-rose-100 {
+    background-color: #e6c6cb !important;
+  }
+
+  /* Borders & dividers */
+  html:not(.dark) .border-slate-100 {
+    border-color: #d2dcd6 !important;
+  }
+  html:not(.dark) .border-slate-200,
+  html:not(.dark) .border-slate-200\/80,
+  html:not(.dark) .border-slate-200\/90 {
+    border-color: #c5d1ca !important;
+  }
+  html:not(.dark) .border-slate-300 {
+    border-color: #b2c2b9 !important;
+  }
+  html:not(.dark) .divide-slate-100 > :not(:first-child) {
+    border-color: #cfd9d3 !important;
+  }
+  html:not(.dark) .border-blue-200\/80 {
+    border-color: #a9c1e2 !important;
+  }
+  html:not(.dark) .border-pink-200\/80 {
+    border-color: #ddb0c5 !important;
+  }
+
+  /* Text tones */
+  html:not(.dark) .text-slate-900 {
+    color: #1b2924 !important;
+  }
+  html:not(.dark) .text-slate-800 {
+    color: #2b3c36 !important;
+  }
+  html:not(.dark) .text-slate-700 {
+    color: #3a4c45 !important;
+  }
+  html:not(.dark) .text-slate-600 {
+    color: #4a5c55 !important;
+  }
+  html:not(.dark) .text-slate-500 {
+    color: #5a6d65 !important;
+  }
+
+  /* Hover states */
+  html:not(.dark) .hover\:bg-slate-50\/70:hover,
+  html:not(.dark) .hover\:bg-slate-100:hover {
+    background-color: #dce4df !important;
+  }
+  html:not(.dark) .hover\:bg-emerald-50\/40:hover,
+  html:not(.dark) .hover\:bg-emerald-50:hover {
+    background-color: #dceae2 !important;
+  }
+  html:not(.dark) .hover\:bg-rose-50:hover {
+    background-color: #ebd5d8 !important;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  html.dark body {
+    background-color: #0b1220;
+    color: #e2e8f0;
+  }
+
+  /* Main surfaces */
+  html.dark .bg-slate-100 {
+    background-color: #0b1220 !important;
+  }
+  html.dark .bg-white {
+    background-color: #111b2e !important;
+  }
+  html.dark .bg-slate-50 {
+    background-color: #17233a !important;
+  }
+  html.dark .bg-slate-200 {
+    background-color: #1e2d48 !important;
+  }
+
+  /* Subtle tinted surfaces */
+  html.dark .bg-emerald-50,
+  html.dark .bg-emerald-50\/70 {
+    background-color: rgba(6, 95, 70, 0.25) !important;
+  }
+  html.dark .bg-emerald-100 {
+    background-color: rgba(6, 95, 70, 0.38) !important;
+  }
+  html.dark .bg-blue-50 {
+    background-color: rgba(30, 64, 175, 0.28) !important;
+  }
+  html.dark .bg-pink-50 {
+    background-color: rgba(157, 23, 77, 0.28) !important;
+  }
+  html.dark .bg-amber-50 {
+    background-color: rgba(146, 64, 14, 0.28) !important;
+  }
+  html.dark .bg-amber-100 {
+    background-color: rgba(146, 64, 14, 0.4) !important;
+  }
+  html.dark .bg-rose-50 {
+    background-color: rgba(159, 18, 57, 0.28) !important;
+  }
+  html.dark .bg-rose-100 {
+    background-color: rgba(159, 18, 57, 0.4) !important;
+  }
+
+  /* Text contrast */
+  html.dark .text-slate-900 {
+    color: #f8fafc !important;
+  }
+  html.dark .text-slate-800 {
+    color: #e2e8f0 !important;
+  }
+  html.dark .text-slate-700 {
+    color: #cbd5e1 !important;
+  }
+  html.dark .text-slate-600 {
+    color: #94a3b8 !important;
+  }
+  html.dark .text-slate-500 {
+    color: #94a3b8 !important;
+  }
+  html.dark .text-slate-400 {
+    color: #64748b !important;
+  }
+  html.dark .text-emerald-900,
+  html.dark .text-emerald-800,
+  html.dark .text-emerald-700 {
+    color: #6ee7b7 !important;
+  }
+  html.dark .text-blue-700 {
+    color: #93c5fd !important;
+  }
+  html.dark .text-pink-700 {
+    color: #f9a8d4 !important;
+  }
+  html.dark .text-amber-800,
+  html.dark .text-amber-700 {
+    color: #fcd34d !important;
+  }
+  html.dark .text-rose-800,
+  html.dark .text-rose-700 {
+    color: #fda4af !important;
+  }
+
+  /* Borders & dividers */
+  html.dark .border-slate-100,
+  html.dark .border-slate-200,
+  html.dark .border-slate-200\/80,
+  html.dark .border-slate-200\/90,
+  html.dark .border-slate-300 {
+    border-color: #243450 !important;
+  }
+  html.dark .divide-slate-100 > :not(:first-child) {
+    border-color: #1f2e47 !important;
+  }
+  html.dark .border-emerald-100,
+  html.dark .border-emerald-200,
+  html.dark .border-emerald-200\/60,
+  html.dark .border-emerald-300 {
+    border-color: rgba(16, 185, 129, 0.35) !important;
+  }
+  html.dark .border-blue-200\/80 {
+    border-color: rgba(59, 130, 246, 0.35) !important;
+  }
+  html.dark .border-pink-200\/80 {
+    border-color: rgba(236, 72, 153, 0.35) !important;
+  }
+  html.dark .border-amber-200 {
+    border-color: rgba(245, 158, 11, 0.35) !important;
+  }
+  html.dark .border-rose-200 {
+    border-color: rgba(244, 63, 94, 0.35) !important;
+  }
+
+  /* Hover states */
+  html.dark .hover\:bg-slate-50\/70:hover,
+  html.dark .hover\:bg-slate-100:hover,
+  html.dark .hover\:bg-slate-200:hover {
+    background-color: #1e2d48 !important;
+  }
+  html.dark .hover\:bg-emerald-50\/40:hover,
+  html.dark .hover\:bg-emerald-50:hover {
+    background-color: rgba(6, 95, 70, 0.3) !important;
+  }
+  html.dark .hover\:bg-rose-50:hover {
+    background-color: rgba(159, 18, 57, 0.3) !important;
+  }
+
+  /* Keep explicit bright button/badge text legible */
+  html.dark .bg-emerald-700,
+  html.dark .bg-emerald-800,
+  html.dark .bg-emerald-900,
+  html.dark .bg-blue-600,
+  html.dark .bg-pink-600,
+  html.dark .bg-rose-600 {
+    color: #ffffff;
+  }
+  html.dark .bg-amber-400 {
+    color: #0f172a !important;
+  }
+
+  /* Inputs & selects inside cards */
+  html.dark input:not([type="checkbox"]):not([type="radio"]),
+  html.dark select,
+  html.dark textarea {
+    color-scheme: dark;
+  }
+  html.dark input::placeholder,
+  html.dark textarea::placeholder {
+    color: #64748b;
+  }
+}
